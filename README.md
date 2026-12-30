@@ -2,7 +2,7 @@
 
 **Build real apps with HTML, CSS, and JavaScript. No framework. No build step.**
 
-Clera is a runtime that turns web code into real app experiences. Write your app in HTML, CSS, and JavaScript. Preview it live in Clera Studio.  Ship it as a Website, PWA or Native app. 
+Clera is a runtime that turns web code into real app experiences. Write your app in HTML, CSS, and JavaScript. Preview it live in [Cortex](https://cortex.cleraos.com).  Ship it as a Website, PWA or Native app. 
 
 ---
 
@@ -44,7 +44,7 @@ That is a working app. No setup, no imports, no configuration.
 ## ✨ What Clera gives you
 
 - **Clera Runtime**: runs your app inside a controlled, secure environment
-- **Cortex**: the IDE built for Clera, with a built-in simulator so you can preview your app on a phone screen without leaving your editor
+- **[Cortex](https://cortex.cleraos.com)**: the IDE built for Clera, with a built-in simulator so you can preview your app on a phone screen without leaving your editor
 - **Export anywhere**: package as a PWA or native app when you are ready
 
 ---
